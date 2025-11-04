@@ -1,0 +1,16 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#F0F8FF"/>
+  <ellipse cx="150" cy="100" rx="120" ry="60" fill="#2F4F4F"/>
+  <rect x="80" y="80" width="30" height="15" rx="2" fill="#FF6347"/>
+  <rect x="120" y="85" width="30" height="15" rx="2" fill="#FFA500"/>
+  <rect x="160" y="80" width="30" height="15" rx="2" fill="#FF69B4"/>
+  <rect x="200" y="85" width="30" height="15" rx="2" fill="#FF6347"/>
+  <rect x="100" y="105" width="30" height="15" rx="2" fill="#FFA500"/>
+  <rect x="140" y="110" width="30" height="15" rx="2" fill="#FF69B4"/>
+  <rect x="180" y="105" width="30" height="15" rx="2" fill="#FF6347"/>
+  <circle cx="95" cy="87" r="2" fill="#FFFFFF"/>
+  <circle cx="135" cy="92" r="2" fill="#FFFFFF"/>
+  <circle cx="175" cy="87" r="2" fill="#FFFFFF"/>
+  <circle cx="215" cy="92" r="2" fill="#FFFFFF"/>
+  <text x="150" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333">Combo Sashimi</text>
+</svg>

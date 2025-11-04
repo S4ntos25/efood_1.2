@@ -1,0 +1,17 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#F5F5DC"/>
+  <rect x="120" y="60" width="60" height="80" rx="5" fill="#8B0000" opacity="0.8"/>
+  <rect x="125" y="50" width="8" height="90" fill="#FFD700"/>
+  <rect x="135" y="45" width="8" height="95" fill="#FFD700"/>
+  <rect x="145" y="50" width="8" height="90" fill="#FFD700"/>
+  <rect x="155" y="48" width="8" height="92" fill="#FFD700"/>
+  <rect x="165" y="52" width="8" height="88" fill="#FFD700"/>
+  <rect x="130" y="55" width="6" height="85" fill="#FFA500"/>
+  <rect x="140" y="50" width="6" height="90" fill="#FFA500"/>
+  <rect x="150" y="53" width="6" height="87" fill="#FFA500"/>
+  <rect x="160" y="57" width="6" height="83" fill="#FFA500"/>
+  <circle cx="128" cy="55" r="2" fill="#FFFF00"/>
+  <circle cx="148" cy="52" r="2" fill="#FFFF00"/>
+  <circle cx="168" cy="58" r="2" fill="#FFFF00"/>
+  <text x="150" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333">Batata Frita Especial</text>
+</svg>

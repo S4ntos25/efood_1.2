@@ -1,0 +1,120 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="chickenGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5DEB3;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#DEB887;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#D2B48C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#BC9A6A;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grillMarks" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A0522D;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="plateGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5F5F5;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="vegetableGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#32CD32;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#228B22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#006400;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="carrotGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FF8C00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF7F50;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="riceGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFACD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5DEB3;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Prato -->
+  <ellipse cx="150" cy="170" rx="130" ry="20" fill="url(#plateGradient)"/>
+  <ellipse cx="150" cy="168" rx="125" ry="18" fill="#FFFFFF"/>
+  
+  <!-- Peito de frango grelhado -->
+  <ellipse cx="150" cy="120" rx="70" ry="30" fill="url(#chickenGradient)"/>
+  
+  <!-- Marcas da grelha no frango -->
+  <rect x="100" y="105" width="100" height="3" fill="url(#grillMarks)" transform="rotate(-15 150 120)"/>
+  <rect x="100" y="115" width="100" height="3" fill="url(#grillMarks)" transform="rotate(-15 150 120)"/>
+  <rect x="100" y="125" width="100" height="3" fill="url(#grillMarks)" transform="rotate(-15 150 120)"/>
+  <rect x="100" y="135" width="100" height="3" fill="url(#grillMarks)" transform="rotate(-15 150 120)"/>
+  
+  <!-- Textura do frango -->
+  <path d="M 110 110 Q 130 105 150 110 Q 170 115 190 120" stroke="#BC9A6A" stroke-width="1" fill="none" opacity="0.6"/>
+  <path d="M 105 125 Q 125 120 145 125 Q 165 130 185 135" stroke="#BC9A6A" stroke-width="1" fill="none" opacity="0.6"/>
+  
+  <!-- Brilho no frango -->
+  <ellipse cx="140" cy="115" rx="20" ry="8" fill="#FFFFFF" opacity="0.3" transform="rotate(-15 140 115)"/>
+  <ellipse cx="165" cy="125" rx="15" ry="6" fill="#FFFFFF" opacity="0.2" transform="rotate(-15 165 125)"/>
+  
+  <!-- Arroz como acompanhamento -->
+  <ellipse cx="80" cy="140" rx="30" ry="12" fill="url(#riceGradient)"/>
+  <ellipse cx="75" cy="135" rx="6" ry="2" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="85" cy="138" rx="5" ry="2" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="78" cy="142" rx="6" ry="2" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="82" cy="132" rx="4" ry="1" fill="#FFFFFF" opacity="0.8"/>
+  
+  <!-- Brócolis -->
+  <circle cx="220" cy="130" r="8" fill="url(#vegetableGradient)"/>
+  <circle cx="215" cy="125" r="6" fill="url(#vegetableGradient)"/>
+  <circle cx="225" cy="125" r="6" fill="url(#vegetableGradient)"/>
+  <circle cx="220" cy="120" r="5" fill="url(#vegetableGradient)"/>
+  <rect x="218" y="135" width="4" height="15" fill="#228B22"/>
+  
+  <circle cx="240" cy="135" r="7" fill="url(#vegetableGradient)"/>
+  <circle cx="235" cy="130" r="5" fill="url(#vegetableGradient)"/>
+  <circle cx="245" cy="130" r="5" fill="url(#vegetableGradient)"/>
+  <circle cx="240" cy="125" r="4" fill="url(#vegetableGradient)"/>
+  <rect x="238" y="140" width="4" height="12" fill="#228B22"/>
+  
+  <!-- Cenouras baby -->
+  <ellipse cx="200" cy="145" rx="3" ry="12" fill="url(#carrotGradient)" transform="rotate(20 200 145)"/>
+  <ellipse cx="210" cy="148" rx="3" ry="10" fill="url(#carrotGradient)" transform="rotate(-10 210 148)"/>
+  <ellipse cx="195" cy="150" rx="3" ry="11" fill="url(#carrotGradient)" transform="rotate(35 195 150)"/>
+  
+  <!-- Folhas das cenouras -->
+  <path d="M 200 135 Q 202 130 204 135 Q 206 130 208 135" stroke="#228B22" stroke-width="1" fill="none"/>
+  <path d="M 210 140 Q 212 135 214 140 Q 216 135 218 140" stroke="#228B22" stroke-width="1" fill="none"/>
+  <path d="M 195 142 Q 197 137 199 142 Q 201 137 203 142" stroke="#228B22" stroke-width="1" fill="none"/>
+  
+  <!-- Ervas frescas (tomilho) -->
+  <path d="M 120 100 Q 122 95 124 100 Q 126 95 128 100 Q 130 95 132 100" stroke="#228B22" stroke-width="1.5" fill="none"/>
+  <circle cx="121" cy="98" r="0.5" fill="#228B22"/>
+  <circle cx="125" cy="97" r="0.5" fill="#228B22"/>
+  <circle cx="129" cy="98" r="0.5" fill="#228B22"/>
+  
+  <path d="M 170 95 Q 172 90 174 95 Q 176 90 178 95 Q 180 90 182 95" stroke="#228B22" stroke-width="1.5" fill="none"/>
+  <circle cx="171" cy="93" r="0.5" fill="#228B22"/>
+  <circle cx="175" cy="92" r="0.5" fill="#228B22"/>
+  <circle cx="179" cy="93" r="0.5" fill="#228B22"/>
+  
+  <!-- Gotas de azeite -->
+  <circle cx="130" cy="105" r="1.5" fill="#FFD700" opacity="0.8"/>
+  <circle cx="170" cy="110" r="1" fill="#FFD700" opacity="0.8"/>
+  <circle cx="155" cy="135" r="1.2" fill="#FFD700" opacity="0.8"/>
+  
+  <!-- Pimenta preta moída -->
+  <circle cx="140" cy="125" r="0.5" fill="#2F4F4F"/>
+  <circle cx="160" cy="115" r="0.5" fill="#2F4F4F"/>
+  <circle cx="175" cy="130" r="0.5" fill="#2F4F4F"/>
+  <circle cx="125" cy="120" r="0.5" fill="#2F4F4F"/>
+  
+  <!-- Fatia de limão -->
+  <circle cx="250" cy="120" r="12" fill="#FFFF00" opacity="0.9"/>
+  <path d="M 238 120 L 262 120 M 250 108 L 250 132 M 244 114 L 256 126 M 256 114 L 244 126" stroke="#FFD700" stroke-width="1"/>
+  <circle cx="250" cy="120" r="10" fill="none" stroke="#FFA500" stroke-width="1.5"/>
+  
+  <!-- Vapor saindo do frango -->
+  <path d="M 130 90 Q 132 85 134 90 Q 136 85 138 90" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M 160 85 Q 162 80 164 85 Q 166 80 168 85" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M 180 90 Q 182 85 184 90 Q 186 85 188 90" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.4"/>
+  
+  <!-- Sombras -->
+  <ellipse cx="150" cy="155" rx="60" ry="8" fill="#000000" opacity="0.1"/>
+  <ellipse cx="80" cy="150" rx="25" ry="3" fill="#000000" opacity="0.1"/>
+  <ellipse cx="220" cy="145" rx="15" ry="3" fill="#000000" opacity="0.1"/>
+</svg>

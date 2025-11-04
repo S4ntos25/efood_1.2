@@ -1,0 +1,12 @@
+<svg width="472" height="217" viewBox="0 0 472 217" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="472" height="217" fill="#8B4513"/>
+  <rect x="50" y="50" width="372" height="117" rx="10" fill="#D2691E"/>
+  <text x="236" y="90" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="24" font-weight="bold">BURGER</text>
+  <text x="236" y="120" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="24" font-weight="bold">PALACE</text>
+  <circle cx="120" cy="140" r="15" fill="#FF6B35"/>
+  <circle cx="160" cy="140" r="15" fill="#FF6B35"/>
+  <circle cx="200" cy="140" r="15" fill="#FF6B35"/>
+  <circle cx="272" cy="140" r="15" fill="#FF6B35"/>
+  <circle cx="312" cy="140" r="15" fill="#FF6B35"/>
+  <circle cx="352" cy="140" r="15" fill="#FF6B35"/>
+</svg>

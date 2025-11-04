@@ -1,0 +1,109 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="plateGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#2F2F2F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1C1C1C;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="riceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFACD;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F5DEB3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DEB887;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="salmonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFA07A;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FA8072;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E9967A;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="tunaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#DC143C;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#B22222;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B0000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="noriGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2F4F2F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1C3A1C;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="wasabiGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#9AFF9A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#32CD32;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="gingerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFEFD5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5DEB3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Prato escuro (estilo japonês) -->
+  <ellipse cx="150" cy="170" rx="140" ry="25" fill="url(#plateGradient)"/>
+  <ellipse cx="150" cy="168" rx="135" ry="22" fill="#2F2F2F"/>
+  
+  <!-- Nigiri de Salmão -->
+  <ellipse cx="80" cy="120" rx="25" ry="12" fill="url(#riceGradient)"/>
+  <ellipse cx="80" cy="115" rx="28" ry="8" fill="url(#salmonGradient)"/>
+  <path d="M 52 115 Q 80 110 108 115" stroke="#E9967A" stroke-width="1" fill="none"/>
+  <ellipse cx="75" cy="113" rx="8" ry="2" fill="#FFFFFF" opacity="0.3"/>
+  
+  <!-- Nigiri de Atum -->
+  <ellipse cx="150" cy="120" rx="25" ry="12" fill="url(#riceGradient)"/>
+  <ellipse cx="150" cy="115" rx="28" ry="8" fill="url(#tunaGradient)"/>
+  <path d="M 122 115 Q 150 110 178 115" stroke="#8B0000" stroke-width="1" fill="none"/>
+  <ellipse cx="145" cy="113" rx="8" ry="2" fill="#FFFFFF" opacity="0.2"/>
+  
+  <!-- Maki Roll -->
+  <circle cx="220" cy="120" r="18" fill="url(#noriGradient)"/>
+  <circle cx="220" cy="120" r="14" fill="url(#riceGradient)"/>
+  <circle cx="220" cy="120" r="6" fill="url(#salmonGradient)"/>
+  <circle cx="218" cy="118" r="2" fill="#32CD32"/> <!-- Pepino -->
+  <circle cx="222" cy="122" r="1.5" fill="#FFD700"/> <!-- Ovo -->
+  
+  <!-- Segundo Maki Roll -->
+  <circle cx="260" cy="135" r="16" fill="url(#noriGradient)"/>
+  <circle cx="260" cy="135" r="12" fill="url(#riceGradient)"/>
+  <circle cx="260" cy="135" r="5" fill="url(#tunaGradient)"/>
+  <circle cx="258" cy="133" r="1.5" fill="#FF6347"/> <!-- Tomate -->
+  
+  <!-- Wasabi -->
+  <path d="M 50 150 Q 55 145 60 150 Q 55 155 50 150" fill="url(#wasabiGradient)"/>
+  <ellipse cx="55" cy="150" rx="8" ry="6" fill="#32CD32" opacity="0.8"/>
+  
+  <!-- Gengibre em conserva -->
+  <ellipse cx="90" cy="155" rx="12" ry="4" fill="url(#gingerGradient)" transform="rotate(15 90 155)"/>
+  <ellipse cx="95" cy="150" rx="10" ry="3" fill="url(#gingerGradient)" transform="rotate(-10 95 150)"/>
+  <ellipse cx="85" cy="160" rx="11" ry="3" fill="url(#gingerGradient)" transform="rotate(25 85 160)"/>
+  
+  <!-- Molho de soja (pequena tigela) -->
+  <ellipse cx="200" cy="160" rx="15" ry="8" fill="#8B4513"/>
+  <ellipse cx="200" cy="158" rx="12" ry="6" fill="#2F1B14"/>
+  <ellipse cx="200" cy="157" rx="10" ry="4" fill="#000000"/>
+  
+  <!-- Pauzinhos (hashi) -->
+  <rect x="120" y="80" width="2" height="40" fill="#DEB887" transform="rotate(15 121 100)"/>
+  <rect x="125" y="82" width="2" height="40" fill="#DEB887" transform="rotate(10 126 102)"/>
+  <ellipse cx="121" cy="82" rx="1" ry="3" fill="#F5DEB3" transform="rotate(15 121 82)"/>
+  <ellipse cx="126" cy="84" rx="1" ry="3" fill="#F5DEB3" transform="rotate(10 126 84)"/>
+  
+  <!-- Detalhes de textura no arroz -->
+  <circle cx="78" cy="118" r="0.5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="82" cy="122" r="0.5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="148" cy="118" r="0.5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="152" cy="122" r="0.5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="218" cy="118" r="0.5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="222" cy="122" r="0.5" fill="#FFFFFF" opacity="0.6"/>
+  
+  <!-- Sementes de gergelim no maki -->
+  <circle cx="215" cy="110" r="0.8" fill="#FFFACD"/>
+  <circle cx="225" cy="112" r="0.8" fill="#FFFACD"/>
+  <circle cx="220" cy="108" r="0.8" fill="#FFFACD"/>
+  <circle cx="255" cy="125" r="0.8" fill="#FFFACD"/>
+  <circle cx="265" cy="127" r="0.8" fill="#FFFACD"/>
+  
+  <!-- Brilho nos peixes -->
+  <ellipse cx="75" cy="112" rx="6" ry="1.5" fill="#FFFFFF" opacity="0.4"/>
+  <ellipse cx="145" cy="112" rx="6" ry="1.5" fill="#FFFFFF" opacity="0.3"/>
+  
+  <!-- Sombras sutis -->
+  <ellipse cx="80" cy="125" rx="20" ry="3" fill="#000000" opacity="0.1"/>
+  <ellipse cx="150" cy="125" rx="20" ry="3" fill="#000000" opacity="0.1"/>
+  <ellipse cx="220" cy="125" rx="15" ry="3" fill="#000000" opacity="0.1"/>
+  <ellipse cx="260" cy="140" rx="13" ry="3" fill="#000000" opacity="0.1"/>
+</svg>

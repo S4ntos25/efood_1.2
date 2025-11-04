@@ -1,0 +1,100 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="salmonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFA07A;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#FA8072;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#E9967A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CD853F;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grillMarks" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A0522D;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="plateGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5F5F5;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="lemonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFF00;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="herbGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#32CD32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#228B22;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="riceGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFACD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5DEB3;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Prato -->
+  <ellipse cx="150" cy="170" rx="130" ry="20" fill="url(#plateGradient)"/>
+  <ellipse cx="150" cy="168" rx="125" ry="18" fill="#FFFFFF"/>
+  
+  <!-- Arroz como acompanhamento -->
+  <ellipse cx="80" cy="140" rx="35" ry="15" fill="url(#riceGradient)"/>
+  <ellipse cx="75" cy="135" rx="8" ry="3" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="85" cy="138" rx="6" ry="2" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="78" cy="142" rx="7" ry="3" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="82" cy="132" rx="5" ry="2" fill="#FFFFFF" opacity="0.8"/>
+  
+  <!-- Filé de salmão principal -->
+  <ellipse cx="150" cy="120" rx="60" ry="25" fill="url(#salmonGradient)"/>
+  
+  <!-- Marcas da grelha -->
+  <rect x="110" y="110" width="80" height="3" fill="url(#grillMarks)" transform="rotate(-10 150 120)"/>
+  <rect x="110" y="120" width="80" height="3" fill="url(#grillMarks)" transform="rotate(-10 150 120)"/>
+  <rect x="110" y="130" width="80" height="3" fill="url(#grillMarks)" transform="rotate(-10 150 120)"/>
+  
+  <!-- Textura do salmão -->
+  <path d="M 120 110 Q 140 105 160 110 Q 180 115 190 120" stroke="#CD853F" stroke-width="1" fill="none" opacity="0.6"/>
+  <path d="M 115 125 Q 135 120 155 125 Q 175 130 185 135" stroke="#CD853F" stroke-width="1" fill="none" opacity="0.6"/>
+  
+  <!-- Brilho no salmão -->
+  <ellipse cx="140" cy="115" rx="15" ry="5" fill="#FFFFFF" opacity="0.3" transform="rotate(-10 140 115)"/>
+  <ellipse cx="165" cy="125" rx="12" ry="4" fill="#FFFFFF" opacity="0.2" transform="rotate(-10 165 125)"/>
+  
+  <!-- Fatias de limão -->
+  <circle cx="220" cy="130" r="15" fill="url(#lemonGradient)"/>
+  <path d="M 205 130 L 235 130 M 220 115 L 220 145 M 212 122 L 228 138 M 228 122 L 212 138" stroke="#FFA500" stroke-width="1"/>
+  <circle cx="220" cy="130" r="12" fill="none" stroke="#FFD700" stroke-width="2"/>
+  
+  <circle cx="200" cy="145" r="12" fill="url(#lemonGradient)" opacity="0.9"/>
+  <path d="M 188 145 L 212 145 M 200 133 L 200 157 M 194 139 L 206 151 M 206 139 L 194 151" stroke="#FFA500" stroke-width="0.8"/>
+  <circle cx="200" cy="145" r="10" fill="none" stroke="#FFD700" stroke-width="1.5"/>
+  
+  <!-- Ervas frescas (endro/dill) -->
+  <path d="M 100 100 Q 102 95 104 100 Q 106 95 108 100 Q 110 95 112 100" stroke="url(#herbGradient)" stroke-width="2" fill="none"/>
+  <path d="M 101 102 L 103 98 M 105 102 L 107 98 M 109 102 L 111 98" stroke="#228B22" stroke-width="0.5"/>
+  
+  <path d="M 190 100 Q 192 95 194 100 Q 196 95 198 100 Q 200 95 202 100" stroke="url(#herbGradient)" stroke-width="2" fill="none"/>
+  <path d="M 191 102 L 193 98 M 195 102 L 197 98 M 199 102 L 201 98" stroke="#228B22" stroke-width="0.5"/>
+  
+  <!-- Aspargos como acompanhamento -->
+  <ellipse cx="240" cy="140" rx="4" ry="20" fill="#32CD32" transform="rotate(15 240 140)"/>
+  <ellipse cx="245" cy="138" rx="4" ry="18" fill="#228B22" transform="rotate(10 245 138)"/>
+  <ellipse cx="235" cy="142" rx="4" ry="19" fill="#32CD32" transform="rotate(20 235 142)"/>
+  
+  <!-- Pontas dos aspargos -->
+  <ellipse cx="240" cy="125" rx="3" ry="5" fill="#9ACD32" transform="rotate(15 240 125)"/>
+  <ellipse cx="245" cy="124" rx="3" ry="4" fill="#9ACD32" transform="rotate(10 245 124)"/>
+  <ellipse cx="235" cy="127" rx="3" ry="5" fill="#9ACD32" transform="rotate(20 235 127)"/>
+  
+  <!-- Gotas de azeite -->
+  <circle cx="130" cy="105" r="1.5" fill="#FFD700" opacity="0.8"/>
+  <circle cx="170" cy="110" r="1" fill="#FFD700" opacity="0.8"/>
+  <circle cx="155" cy="135" r="1.2" fill="#FFD700" opacity="0.8"/>
+  
+  <!-- Pimenta preta moída -->
+  <circle cx="140" cy="125" r="0.5" fill="#2F4F4F"/>
+  <circle cx="160" cy="115" r="0.5" fill="#2F4F4F"/>
+  <circle cx="175" cy="130" r="0.5" fill="#2F4F4F"/>
+  <circle cx="125" cy="120" r="0.5" fill="#2F4F4F"/>
+  
+  <!-- Vapor (opcional) -->
+  <path d="M 130 90 Q 132 85 134 90 Q 136 85 138 90" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M 160 85 Q 162 80 164 85 Q 166 80 168 85" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M 180 90 Q 182 85 184 90 Q 186 85 188 90" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.4"/>
+</svg>

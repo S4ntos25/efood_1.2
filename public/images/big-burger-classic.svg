@@ -1,0 +1,14 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#F5F5DC"/>
+  <ellipse cx="150" cy="70" rx="60" ry="15" fill="#DEB887"/>
+  <rect x="90" y="85" width="120" height="8" fill="#228B22"/>
+  <rect x="90" y="95" width="120" height="8" fill="#FF6347"/>
+  <rect x="90" y="105" width="120" height="15" fill="#8B4513"/>
+  <rect x="90" y="122" width="120" height="8" fill="#FFD700"/>
+  <ellipse cx="150" cy="140" rx="60" ry="15" fill="#DEB887"/>
+  <circle cx="110" cy="75" r="3" fill="#8B4513"/>
+  <circle cx="130" cy="75" r="3" fill="#8B4513"/>
+  <circle cx="170" cy="75" r="3" fill="#8B4513"/>
+  <circle cx="190" cy="75" r="3" fill="#8B4513"/>
+  <text x="150" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333">Classic Burger</text>
+</svg>

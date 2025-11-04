@@ -1,0 +1,23 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#FFF8DC"/>
+  <ellipse cx="150" cy="140" rx="100" ry="30" fill="#8B4513"/>
+  <ellipse cx="150" cy="100" rx="80" ry="25" fill="#F4A460"/>
+  <rect x="70" y="85" width="160" height="30" rx="15" fill="#DEB887"/>
+  <rect x="75" y="90" width="150" height="6" fill="#8B4513"/>
+  <rect x="75" y="98" width="150" height="4" fill="#228B22"/>
+  <rect x="75" y="104" width="150" height="5" fill="#FF6347"/>
+  <rect x="75" y="111" width="150" height="3" fill="#FFFF00"/>
+  <circle cx="90" cy="93" r="2" fill="#8B0000"/>
+  <circle cx="120" cy="95" r="2" fill="#8B0000"/>
+  <circle cx="150" cy="93" r="2" fill="#8B0000"/>
+  <circle cx="180" cy="95" r="2" fill="#8B0000"/>
+  <circle cx="210" cy="93" r="2" fill="#8B0000"/>
+  <circle cx="105" cy="101" r="1" fill="#32CD32"/>
+  <circle cx="135" cy="102" r="1" fill="#32CD32"/>
+  <circle cx="165" cy="101" r="1" fill="#32CD32"/>
+  <circle cx="195" cy="102" r="1" fill="#32CD32"/>
+  <ellipse cx="110" cy="107" rx="3" ry="1" fill="#DC143C"/>
+  <ellipse cx="150" cy="108" rx="3" ry="1" fill="#DC143C"/>
+  <ellipse cx="190" cy="107" rx="3" ry="1" fill="#DC143C"/>
+  <text x="150" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333">Burrito Completo</text>
+</svg>

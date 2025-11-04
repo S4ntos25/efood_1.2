@@ -1,0 +1,22 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#F0F8FF"/>
+  <ellipse cx="150" cy="100" rx="120" ry="60" fill="#2F4F4F"/>
+  <circle cx="90" cy="85" r="12" fill="#FFFFFF"/>
+  <circle cx="90" cy="85" r="8" fill="#FF6347"/>
+  <circle cx="130" cy="90" r="12" fill="#FFFFFF"/>
+  <circle cx="130" cy="90" r="8" fill="#FFA500"/>
+  <circle cx="170" cy="85" r="12" fill="#FFFFFF"/>
+  <circle cx="170" cy="85" r="8" fill="#FF69B4"/>
+  <circle cx="210" cy="90" r="12" fill="#FFFFFF"/>
+  <circle cx="210" cy="90" r="8" fill="#FF6347"/>
+  <circle cx="110" cy="115" r="12" fill="#FFFFFF"/>
+  <circle cx="110" cy="115" r="8" fill="#FFA500"/>
+  <circle cx="150" cy="120" r="12" fill="#FFFFFF"/>
+  <circle cx="150" cy="120" r="8" fill="#FF69B4"/>
+  <circle cx="190" cy="115" r="12" fill="#FFFFFF"/>
+  <circle cx="190" cy="115" r="8" fill="#FF6347"/>
+  <rect x="85" y="82" width="10" height="2" fill="#228B22"/>
+  <rect x="125" y="87" width="10" height="2" fill="#228B22"/>
+  <rect x="165" y="82" width="10" height="2" fill="#228B22"/>
+  <text x="150" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333">Combo Sushi</text>
+</svg>

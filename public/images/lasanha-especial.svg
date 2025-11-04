@@ -1,0 +1,118 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pastaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5DEB3;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#DEB887;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D2B48C;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cheeseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFACD;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F0E68C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DAA520;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="sauceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6347;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#DC143C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B22222;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="plateGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5F5F5;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="meatGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#A0522D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="herbGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#228B22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#006400;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Prato -->
+  <ellipse cx="150" cy="175" rx="130" ry="20" fill="url(#plateGradient)"/>
+  <ellipse cx="150" cy="173" rx="125" ry="18" fill="#FFFFFF"/>
+  
+  <!-- Base da lasanha (primeira camada de massa) -->
+  <rect x="80" y="140" width="140" height="8" fill="url(#pastaGradient)" rx="2"/>
+  
+  <!-- Primeira camada de molho -->
+  <rect x="82" y="135" width="136" height="5" fill="url(#sauceGradient)" rx="1"/>
+  
+  <!-- Primeira camada de queijo -->
+  <rect x="83" y="130" width="134" height="6" fill="url(#cheeseGradient)" rx="1"/>
+  
+  <!-- Segunda camada de massa -->
+  <rect x="80" y="125" width="140" height="8" fill="url(#pastaGradient)" rx="2"/>
+  
+  <!-- Segunda camada de molho com carne -->
+  <rect x="82" y="120" width="136" height="5" fill="url(#sauceGradient)" rx="1"/>
+  <ellipse cx="100" cy="122" rx="3" ry="1" fill="url(#meatGradient)"/>
+  <ellipse cx="130" cy="123" rx="4" ry="1" fill="url(#meatGradient)"/>
+  <ellipse cx="160" cy="122" rx="3" ry="1" fill="url(#meatGradient)"/>
+  <ellipse cx="190" cy="123" rx="4" ry="1" fill="url(#meatGradient)"/>
+  
+  <!-- Segunda camada de queijo -->
+  <rect x="83" y="115" width="134" height="6" fill="url(#cheeseGradient)" rx="1"/>
+  
+  <!-- Terceira camada de massa -->
+  <rect x="80" y="110" width="140" height="8" fill="url(#pastaGradient)" rx="2"/>
+  
+  <!-- Camada superior de molho -->
+  <rect x="82" y="105" width="136" height="5" fill="url(#sauceGradient)" rx="1"/>
+  
+  <!-- Queijo derretido no topo -->
+  <rect x="83" y="100" width="134" height="8" fill="url(#cheeseGradient)" rx="2"/>
+  
+  <!-- Queijo dourado e borbulhante -->
+  <ellipse cx="110" cy="102" rx="8" ry="3" fill="#DAA520" opacity="0.8"/>
+  <ellipse cx="150" cy="101" rx="12" ry="4" fill="#DAA520" opacity="0.8"/>
+  <ellipse cx="190" cy="103" rx="10" ry="3" fill="#DAA520" opacity="0.8"/>
+  <ellipse cx="130" cy="104" rx="6" ry="2" fill="#DAA520" opacity="0.8"/>
+  <ellipse cx="170" cy="102" rx="9" ry="3" fill="#DAA520" opacity="0.8"/>
+  
+  <!-- Bolhas no queijo -->
+  <circle cx="115" cy="100" r="1.5" fill="#F0E68C"/>
+  <circle cx="155" cy="99" r="2" fill="#F0E68C"/>
+  <circle cx="185" cy="101" r="1.2" fill="#F0E68C"/>
+  <circle cx="135" cy="102" r="1" fill="#F0E68C"/>
+  <circle cx="175" cy="100" r="1.8" fill="#F0E68C"/>
+  
+  <!-- Bordas douradas -->
+  <rect x="80" y="100" width="4" height="48" fill="#B8860B" rx="1"/>
+  <rect x="216" y="100" width="4" height="48" fill="#B8860B" rx="1"/>
+  <rect x="80" y="144" width="140" height="4" fill="#B8860B" rx="1"/>
+  
+  <!-- Manjericão fresco no topo -->
+  <ellipse cx="120" cy="95" rx="4" ry="2" fill="url(#herbGradient)" transform="rotate(15 120 95)"/>
+  <ellipse cx="180" cy="96" rx="3" ry="2" fill="url(#herbGradient)" transform="rotate(-20 180 96)"/>
+  <ellipse cx="160" cy="94" rx="4" ry="2" fill="url(#herbGradient)" transform="rotate(30 160 94)"/>
+  
+  <!-- Nervuras das folhas -->
+  <path d="M 120 95 L 120 97" stroke="#006400" stroke-width="0.5"/>
+  <path d="M 180 96 L 180 98" stroke="#006400" stroke-width="0.5"/>
+  <path d="M 160 94 L 160 96" stroke="#006400" stroke-width="0.5"/>
+  
+  <!-- Gotas de azeite -->
+  <circle cx="125" cy="92" r="1" fill="#FFD700" opacity="0.8"/>
+  <circle cx="165" cy="91" r="0.8" fill="#FFD700" opacity="0.8"/>
+  <circle cx="185" cy="93" r="1.2" fill="#FFD700" opacity="0.8"/>
+  
+  <!-- Vapor saindo da lasanha -->
+  <path d="M 100 85 Q 102 80 104 85 Q 106 80 108 85" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.6"/>
+  <path d="M 150 80 Q 152 75 154 80 Q 156 75 158 80" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.6"/>
+  <path d="M 200 85 Q 202 80 204 85 Q 206 80 208 85" stroke="#FFFFFF" stroke-width="1" fill="none" opacity="0.6"/>
+  
+  <!-- Sombra da lasanha -->
+  <ellipse cx="150" cy="155" rx="70" ry="8" fill="#000000" opacity="0.2"/>
+  
+  <!-- Detalhes de textura nas camadas -->
+  <path d="M 85 142 Q 150 140 215 142" stroke="#D2B48C" stroke-width="0.5" fill="none"/>
+  <path d="M 85 127 Q 150 125 215 127" stroke="#D2B48C" stroke-width="0.5" fill="none"/>
+  <path d="M 85 112 Q 150 110 215 112" stroke="#D2B48C" stroke-width="0.5" fill="none"/>
+  
+  <!-- Brilho no queijo superior -->
+  <ellipse cx="140" cy="98" rx="20" ry="3" fill="#FFFFFF" opacity="0.3"/>
+  <ellipse cx="170" cy="99" rx="15" ry="2" fill="#FFFFFF" opacity="0.2"/>
+</svg>
